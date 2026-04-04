@@ -1,3 +1,7 @@
+# 04.04.2026: v3.0.0
+
+* ESLint 10.
+
 # 14.02.2026: v2.2.0
 
 * Removed dependency to eslint-plugin-deprecation. Used @typescript-eslint/no-deprecated instead.

@@ -16,12 +16,12 @@ Next, install `eslint-plugin-blackcomb-defaults` and required dependencies:
 npm install eslint-plugin-blackcomb-defaults @stylistic/eslint-plugin eslint-plugin-import eslint-plugin-import-newlines --save-dev
 ```
 
-As the "import" plugin does not officially support ESLint 9, the respective dependency must be overridden in the package.json:
+As the "import" plugin does not officially support ESLint 10, the respective dependency must be overridden in the package.json:
 
 ```json
   "overrides": {
     "eslint-plugin-import": {
-      "eslint": ">=9"
+      "eslint": ">=10"
     }
   }
 ```
