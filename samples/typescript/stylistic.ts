@@ -6,18 +6,20 @@ const keySpacing: {
 } = {
   // eslint-disable-next-line @stylistic/key-spacing
   abc : 'hello world',
-  // eslint-disable-next-line @stylistic/object-property-newline
+  // eslint-disable-next-line @stylistic/list-style
   def: 3, ghi: 5
 };
 
 const allPropertiesOnOneLine = { a: 3, b: 4, c: 5 };
 
 const arrayBracketNewline1 = [4, 3];
-const arrayBracketNewline2 = [4,
-  3];
+const arrayBracketNewline2 = [
+  4,
+  3
+];
 const arrayBracketNewline3 = [
   4,
-  // eslint-disable-next-line @stylistic/array-element-newline
+  // eslint-disable-next-line @stylistic/list-style
   3, 2
 ];
 const arrayBracketNewline4 = [
@@ -36,8 +38,9 @@ if ('no-constant-condition') {
 // eslint-disable-next-line @stylistic/space-infix-ops
 const spaceInfixOps = 4+3;
 
-// eslint-disable-next-line @stylistic/function-paren-newline
+// eslint-disable-next-line @stylistic/list-style
 function functionParenNewline1(p1: string,
+// eslint-disable-next-line @stylistic/list-style
   p2: number
 ) {
   return 4;
@@ -72,9 +75,9 @@ const noConfusingArrow: (a: boolean) => number = (a) => a ? 2 : 3;
 
 type IndentForTernary<T> =
   T extends Record<number, number>
-    ? (number | {
+    ? number | {
       a: string;
-    })
+    }
     : 2;
 
 // This is accepted only due to a workaround for @stylistic/indent (ignoredNodes: ['VariableDeclarator > * > *']).
@@ -109,10 +112,13 @@ const indentBinaryOps =
     // eslint-disable-next-line @stylistic/indent-binary-ops
     && noConfusingArrow(false);
 
-// eslint-disable-next-line @stylistic/type-generic-spacing
-type TypeGenericSpacing<T > = Record<string, T>;
+// eslint-disable-next-line @stylistic/list-style,@stylistic/type-generic-spacing
+type TypeGenericListStyle<T > = Record<string, T>;
 
 // eslint-disable-next-line @stylistic/type-generic-spacing
+type TypeGenericSpacing <T> = Record<string, T>;
+
+// eslint-disable-next-line @stylistic/list-style,@stylistic/type-generic-spacing
 type TypeGenericInstantiationSpacing<T> = Record<string, T >;
 
 // eslint-disable-next-line @stylistic/semi-spacing

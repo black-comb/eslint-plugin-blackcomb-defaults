@@ -1,3 +1,7 @@
+# 29.12.2026: v4.0.0
+
+* @stylistic/eslint-plugin 6: Merged deprecated rules into list-style rule.
+
 # 04.04.2026: v3.0.0
 
 * ESLint 10.
